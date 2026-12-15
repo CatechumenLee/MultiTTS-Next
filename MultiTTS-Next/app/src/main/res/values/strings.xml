@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MultiTTS Next</string>
+    <string name="tts_sample_zh">你好，这是 MultiTTS Next 的文字转语音示例。</string>
+    <string name="tts_sample_en">Hello, this is a text-to-speech sample from MultiTTS Next.</string>
+</resources>

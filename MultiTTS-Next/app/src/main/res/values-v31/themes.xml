@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MultiTtsNext.StartupContent" parent="Theme.MultiTtsNext">
+        <item name="android:windowBackground">@color/app_icon_background</item>
+    </style>
+
+    <style name="Theme.MultiTtsNext.Starting" parent="Theme.MultiTtsNext.StartupContent">
+        <item name="android:statusBarColor">@color/app_icon_background</item>
+        <item name="android:navigationBarColor">@color/app_icon_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="android:windowSplashScreenBackground">@color/app_icon_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_mark</item>
+    </style>
+</resources>
